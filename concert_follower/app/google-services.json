@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "324156188501",
+    "project_id": "concert-follower",
+    "storage_bucket": "concert-follower.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324156188501:android:be20e45dceb5f106e231dc",
+        "android_client_info": {
+          "package_name": "com.example.cc2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmnh1d-HABfXtAL1qqcOiQrmgQ4y_Ihfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324156188501:android:048c74561e09f194e231dc",
+        "android_client_info": {
+          "package_name": "com.example.concert_follower"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmnh1d-HABfXtAL1qqcOiQrmgQ4y_Ihfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324156188501:android:2cb00becf87cae7de231dc",
+        "android_client_info": {
+          "package_name": "com.example.concert_follower_copy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmnh1d-HABfXtAL1qqcOiQrmgQ4y_Ihfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324156188501:android:8235360efb4fd2e2e231dc",
+        "android_client_info": {
+          "package_name": "com.example.concertfollower"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmnh1d-HABfXtAL1qqcOiQrmgQ4y_Ihfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324156188501:android:6e7ba74e71b9a603e231dc",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmnh1d-HABfXtAL1qqcOiQrmgQ4y_Ihfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

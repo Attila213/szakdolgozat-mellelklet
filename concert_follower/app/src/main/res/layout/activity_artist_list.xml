@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ArtistListActivity"
+    android:orientation="vertical">
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/artistsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="591dp"
+        android:clipToPadding="false"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <EditText
+        android:id="@+id/bandNameText"
+        android:layout_width="291dp"
+        android:layout_height="54dp"
+        android:ems="10"
+        android:hint="Band Name"
+        android:inputType="text"
+        android:text=""
+        app:layout_constraintBottom_toTopOf="@+id/artistsRecyclerView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Switch
+        android:id="@+id/switchButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Show Favourits"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/artistsRecyclerView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bandNameText" />
+
+    <Switch
+        android:id="@+id/orderButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="List the newest"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/artistsRecyclerView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bandNameText" />
+
+    <Button
+        android:id="@+id/options"
+        android:layout_width="61dp"
+        android:layout_height="37dp"
+        android:layout_marginTop="52dp"
+        android:layout_marginBottom="52dp"
+        android:drawableStart="@drawable/baseline_settings_24"
+        android:text=""
+        app:icon="@drawable/baseline_settings_24"
+        app:layout_constraintBottom_toTopOf="@+id/artistsRecyclerView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.272"
+        app:layout_constraintStart_toEndOf="@+id/bandNameText"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--
+    <com.google.android.material.tabs.TabLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tabLayout"
+        android:background="#075E53"
+        app:tabIndicator="@color/white"
+        app:tabSelectedTextColor="@color/black"
+        >
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All Artists"
+            />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Favourite Artists" />
+
+    </com.google.android.material.tabs.TabLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/frameLayout"/>
+        -->
+</androidx.constraintlayout.widget.ConstraintLayout>
